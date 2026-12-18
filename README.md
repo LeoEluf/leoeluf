@@ -8,7 +8,6 @@
 
 <a href="https://www.linkedin.com/in/leonardo-eluf"><img src="https://img.shields.io/badge/LinkedIn-0F766E?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:contatoleonardoeluf@gmail.com"><img src="https://img.shields.io/badge/Contact-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-<a href="https://instagram.com/leo_eluf"><img src="https://img.shields.io/badge/Instagram-334155?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
